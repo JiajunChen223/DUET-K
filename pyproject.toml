@@ -5,10 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "duetk-experiment-support"
 version = "0.1.0"
-description = "Experimental supporting utilities for DUET-K"
+description = "DUET-K reconstruction core and experimental utilities"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 license = {file = "LICENSE"}
 
+[project.optional-dependencies]
+model = ["torch>=2.1"]
+
 [tool.setuptools.packages.find]
-include = ["duetk_support*"]
+include = ["duetk_support*", "duetk_core*"]
